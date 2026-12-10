@@ -4,12 +4,15 @@ from django.conf import settings
 settings.configure(
     DEBUG=False,
     ROOT_URLCONF=__name__,
-    ALLOWED_HOSTS=[
-        "127.0.0.1",
-        "localhost",
-        "192.168.149.108",
-        "192.168.149.109"
-    ],
+ ALLOWED_HOSTS=[
+    "127.0.0.1",
+    "localhost",
+    "192.168.149.108",
+    "192.168.149.109",
+    "192.168.149.110",
+    "192.168.149.111",
+    "192.168.149.112"
+],
     MIDDLEWARE=[
         "django.middleware.security.SecurityMiddleware",
         "django.middleware.common.CommonMiddleware"
